@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="blog-header">
+        <h1 class="blog-title">My Simple Blog</h1>
+        <p class="blog-subtitle">Thoughts, stories and random ideas</p>
+    </div>
+
+    <div class="blog-content">
+     
+        <div class="blog-image-container">
+            <img src="https://images.unsplash.com/photo-1503264116251-35a269479413" 
+                 alt="Blog Image" 
+                 class="blog-image">
+        </div>
+
+        <div class="blog-article">
+            <h2 class="article-title">Finding Creativity in Everyday Life</h2>
+
+            <p class="article-text">
+                Creativity isn’t just about painting, writing, or designing — it’s the way you approach the world.
+                Every day, we make small decisions that reflect imagination and personal style. From how we solve
+                problems to how we express ourselves, creativity appears in surprising places.
+            </p>
+
+            <p class="article-text">
+                One thing I’ve learned is that inspiration doesn’t always show up suddenly. Sometimes it comes from
+                simple habits: taking a walk, observing people, listening to music, or even just sitting quietly.
+                When we slow down enough to actually notice our environment, ideas begin to flow naturally.
+            </p>
+
+            <p class="article-text">
+                The goal isn’t to be perfect, it’s to stay curious. Once you remain open to new experiences, your
+                creativity grows without effort. Keep exploring, keep learning, and keep paying attention to the things
+                that make life interesting.
+            </p>
+        </div>
+
+        <h3 class="article-title">Popular Posts</h3>
+        <div class="blog-popular-images">
+            <img src="https://picsum.photos/400/200" alt="Popular Post 1">
+            <img src="https://picsum.photos/400/201" alt="Popular Post 2">
+            <img src="https://picsum.photos/400/202" alt="Popular Post 3">
+        </div>
+
+    </div>
+
+    <div class="blog-footer">
+        <p class="footer-text">© 2025 My Simple Blog. All rights reserved.</p>
+    </div>
+
+</body>
+</html>
